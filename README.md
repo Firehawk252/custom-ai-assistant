@@ -26,9 +26,9 @@ The application uses a locally running AI model through Ollama. Users can custom
 
 ### Communication Settings
 - Allow users to customize:
-  - Tone: Formal, casual, friendly, direct
-  - Response length: Short, balanced, detailed
-  - Language: English, Spansih, French, etc
+  - Tone: Formal, friendly, direct, humorous
+  - Response length: Short, normal, detailed
+  - Language: English, Spanish, French, etc
   - Technical Level: Beginner, intermediate, advanced
   - Creativity: More predictable or more creative responses
 
@@ -54,9 +54,8 @@ The application uses a locally running AI model through Ollama. Users can custom
 | Python | Application logic |
 | Ollama | Local AI model execution |
 | Llama 3.2 | Initial language model |
-| SQLite | Conversation and preference storage |
-| JSON | Configuration and settings |
-| Tkinter | Desktop graphical interface |
+| JSON | Conversation, settings, and memory storage |
+| CustomTkinter | Desktop graphical interface |
 
 ## Development Roadmap
 ### Completed
@@ -67,25 +66,25 @@ The application uses a locally running AI model through Ollama. Users can custom
 - Stage 3 - Communication Settings
   - Add tone, response length, language, and technical-level settings
 - Stage 4 - Conversation Management
-  - Save, load, rename, and delete conversations using SQLite
+  - Save, load, rename, and delete conversations using JSON files
 - Stage 5 - Long-Term Memory
   - Implement manually managed persistent memory using JSON
+- Stage 6 - Graphical Interface
+  - Built a desktop application with a chat window and customization panel
 
 ### Future Improvements
 
-- Stage 6 - Persistent Preferences
+- Stage 7 - Persistent Preferences
   - Save user customization settings between application sessions
   - Automatically apply saved preferences when the application starts
   - Allow users to reset preferences to defaults
-- Stage 7 - Conversation Context Management
+- Stage 8 - Conversation Context Management
   - Add tools for monitoring and managing conversation history as it grows
-- Stage 8 - Model Configuration
+- Stage 9 - Model Configuration
   - Allow users to select from locally installed AI models
   - Add configurable model parameters
   - Display the currently selected model
-- Stage 9 - Graphical Interface
-  - Build a desktop application with a chat window and customization panel
-- Stage 8 - Advanced Features
+- Stage 10 - Advanced Features
   - Explore document analysis and additional AI capabilities
 
 ### Disclaimer
